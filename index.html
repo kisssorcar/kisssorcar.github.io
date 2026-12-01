@@ -305,15 +305,11 @@
 
     /* Hero screenshot */
     .screenshot { margin: 0 auto 1.5rem; padding: 0 1.5rem; }
-    .screenshot img, .screenshot video {
-      display: block; width: 100%;
+    .screenshot img {
+      display: block; width: 100%; height: auto; aspect-ratio: 16 / 10;
       border: 1px solid var(--border); border-radius: 12px;
       box-shadow: var(--shadow-2); background: #000;
     }
-    .screenshot video { aspect-ratio: 16 / 10; height: auto; }
-    .screenshot .tour-dark { display: none; }
-    html[data-theme="dark"] .screenshot .tour-light { display: none; }
-    html[data-theme="dark"] .screenshot .tour-dark { display: block; }
     .screenshot-caption {
       margin: 0.6rem 0 0; text-align: center;
       font-size: 0.85rem; color: var(--text-dim);
@@ -1277,7 +1273,7 @@
     .benchmark .cell .v { color: var(--text); }
 
     /* Hero screenshot frame. */
-    .screenshot img, .screenshot video {
+    .screenshot img {
       border: 1px solid rgba(167,139,250,0.30);
       box-shadow:
         0 30px 90px -30px rgba(45,212,191,0.45),
@@ -1847,17 +1843,9 @@
 
   <!-- Hero screenshot -->
   <div class="screenshot">
-    <video class="tour-light" controls muted playsinline preload="none"
-           poster="assets/KISS-Sorcar-showcase-light.png"
-           aria-label="KISS Sorcar welcome page; press play for a 72-second tour">
-      <source src="assets/KISS-Sorcar-tour.mp4" type="video/mp4">
-    </video>
-    <video class="tour-dark" controls muted playsinline preload="none"
-           poster="assets/KISS-Sorcar-showcase.png"
-           aria-label="KISS Sorcar welcome page; press play for a 72-second tour">
-      <source src="assets/KISS-Sorcar-tour.mp4" type="video/mp4">
-    </video>
-    <p class="screenshot-caption">Press play for a 72-second tour: sub-agents working in parallel, the built-in browser, a bug fixed end to end, the editor and terminal, scheduled jobs.</p>
+    <img src="assets/KISS-Sorcar-tour.gif"
+         alt="Animated tour of KISS Sorcar: asking a task, three sub-agents working in parallel, the built-in browser, fixing a bug and opening a pull request, the editor and terminal, scheduled jobs and connectors, light and dark themes">
+    <p class="screenshot-caption">A 72-second tour: sub-agents working in parallel, the built-in browser, a bug fixed end to end, the editor and terminal, scheduled jobs.</p>
   </div>
 
   <!-- Preferred way to install KISS Sorcar (full stack) — directly below the screenshot. -->
